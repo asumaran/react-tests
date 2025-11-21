@@ -25,62 +25,62 @@
   },
   {
     "label": "Accordion",
-    "componentPath": "./components/Accordion"
+    "componentPath": "@/components/Accordion"
   },
   {
     "label": "Progress Bar",
-    "componentPath": "./components/ProgressBar"
+    "componentPath": "@/components/ProgressBar"
   },
   {
     "label": "Click Anywhere",
-    "componentPath": "./components/ClickAnywhere"
+    "componentPath": "@/components/ClickAnywhere"
   },
   {
     "label": "useCounter2",
-    "componentPath": "./components/UseCounter2"
+    "componentPath": "@/components/UseCounter2"
   },
   {
     "label": "useCycle",
-    "componentPath": "./components/UseCycle"
+    "componentPath": "@/components/UseCycle"
   },
   {
     "label": "Mortgage Calculator",
-    "componentPath": "./components/MortgageCalculator"
+    "componentPath": "@/components/MortgageCalculator"
   },
   {
     "label": "Suspense",
-    "componentPath": "./components/Suspense"
+    "componentPath": "@/components/Suspense"
   },
   {
     "label": "useArray",
-    "componentPath": "./components/UseArrayPage"
+    "componentPath": "@/components/UseArrayPage"
   },
   {
     "label": "useDebounce",
-    "componentPath": "./components/UseDebouncePage"
+    "componentPath": "@/components/UseDebouncePage"
   },
   {
     "label": "useSet",
-    "componentPath": "./components/UseSetPage"
+    "componentPath": "@/components/UseSetPage"
   },
   {
     "label": "useTimeout",
-    "componentPath": "./components/UseTimeoutPage"
+    "componentPath": "@/components/UseTimeoutPage"
   },
   {
     "label": "useWindowSize",
-    "componentPath": "./components/UseWindowSizePage"
+    "componentPath": "@/components/UseWindowSizePage"
   },
   {
     "label": "dataTable",
-    "componentPath": "./components/UseDataTablePage"
+    "componentPath": "@/components/UseDataTablePage"
   },
   {
     "label": "TodoList",
-    "componentPath": "./components/TodoListPage"
+    "componentPath": "@/components/TodoListPage"
   },
   {
     "label": "UseBoolean",
-    "componentPath": "./components/UseBooleanPage"
+    "componentPath": "@/components/UseBooleanPage"
   }
 ]

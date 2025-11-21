@@ -92,7 +92,7 @@ async function main() {
 
     routesData.push({
       label,
-      componentPath: `./components/${pascalName}`,
+      componentPath: `@/components/${pascalName}`,
     });
 
     writeFileSync(routesJsonPath, JSON.stringify(routesData, null, 2) + '\n', 'utf-8');
