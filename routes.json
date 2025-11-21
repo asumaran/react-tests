@@ -1,0 +1,86 @@
+[
+  {
+    "label": "Counter",
+    "componentPath": "@/components/counter"
+  },
+  {
+    "label": "Controlled Input",
+    "componentPath": "@/components/controlledInput"
+  },
+  {
+    "label": "Filtered List",
+    "componentPath": "@/components/filteredList"
+  },
+  {
+    "label": "Theme Toggle",
+    "componentPath": "@/components/themeToggle"
+  },
+  {
+    "label": "Fetch",
+    "componentPath": "@/components/fetch"
+  },
+  {
+    "label": "Tabs",
+    "componentPath": "@/components/tabs"
+  },
+  {
+    "label": "Accordion",
+    "componentPath": "./components/Accordion"
+  },
+  {
+    "label": "Progress Bar",
+    "componentPath": "./components/ProgressBar"
+  },
+  {
+    "label": "Click Anywhere",
+    "componentPath": "./components/ClickAnywhere"
+  },
+  {
+    "label": "useCounter2",
+    "componentPath": "./components/UseCounter2"
+  },
+  {
+    "label": "useCycle",
+    "componentPath": "./components/UseCycle"
+  },
+  {
+    "label": "Mortgage Calculator",
+    "componentPath": "./components/MortgageCalculator"
+  },
+  {
+    "label": "Suspense",
+    "componentPath": "./components/Suspense"
+  },
+  {
+    "label": "useArray",
+    "componentPath": "./components/UseArrayPage"
+  },
+  {
+    "label": "useDebounce",
+    "componentPath": "./components/UseDebouncePage"
+  },
+  {
+    "label": "useSet",
+    "componentPath": "./components/UseSetPage"
+  },
+  {
+    "label": "useTimeout",
+    "componentPath": "./components/UseTimeoutPage"
+  },
+  {
+    "label": "useWindowSize",
+    "componentPath": "./components/UseWindowSizePage"
+  },
+  {
+    "label": "dataTable",
+    "componentPath": "./components/UseDataTablePage"
+  },
+  {
+    "label": "TodoList",
+    "componentPath": "./components/TodoListPage"
+  },
+  {
+    "label": "UseBoolean",
+    "componentPath": "./components/UseBooleanPage"
+  }
+]
