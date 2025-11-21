@@ -98,3 +98,5 @@ function useSet<T>(initialState = new Set<T>()): UseSetReturn<T> {
     has,
   };
 }
+
+export default UseSetPage;

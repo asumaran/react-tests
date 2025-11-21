@@ -32,3 +32,5 @@ function useDebounce<T>(value: T, delay: number) {
 
   return delayedValue;
 }
+
+export default UseDebouncePage;

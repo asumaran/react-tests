@@ -1,26 +1,31 @@
-import ControlledInput from '@/components/controlledInput';
-import Counter from '@/components/counter';
-import Fetch from '@/components/fetch';
-import FilteredList from '@/components/filteredList';
-import Tabs from '@/components/tabs';
-import ThemeToggle from '@/components/themeToggle';
+// ⚠️ THIS FILE IS AUTO-GENERATED - DO NOT EDIT MANUALLY
+// To add a new route, either:
+// 1. Use the CLI: npm run create
+// 2. Edit routes.json and run: npm run generate:routes
+
 import Index from './components/index';
+import Counter from '@/components/counter';
+import ControlledInput from '@/components/controlledInput';
+import FilteredList from '@/components/filteredList';
+import ThemeToggle from '@/components/themeToggle';
+import Fetch from '@/components/fetch';
+import Tabs from '@/components/tabs';
 import Accordion from './components/Accordion';
 import ProgressBar from './components/ProgressBar';
 import ClickAnywhere from './components/ClickAnywhere';
 import UseCounter2 from './components/UseCounter2';
 import UseCycle from './components/UseCycle';
 import MortgageCalculator from './components/MortgageCalculator';
-import SuspensePage from './components/Suspense';
-import { createRoutesWithPaths } from './lib/createRoutesWithPaths';
+import Suspense from './components/Suspense';
 import UseArrayPage from './components/UseArrayPage';
-import { UseDebouncePage } from './components/UseDebouncePage';
-import { UseSetPage } from './components/UseSetPage';
+import UseDebouncePage from './components/UseDebouncePage';
+import UseSetPage from './components/UseSetPage';
 import UseTimeoutPage from './components/UseTimeoutPage';
 import UseWindowSizePage from './components/UseWindowSizePage';
 import UseDataTablePage from './components/UseDataTablePage';
 import TodoListPage from './components/TodoListPage';
 import UseBooleanPage from './components/UseBooleanPage';
+import { createRoutesWithPaths } from './lib/createRoutesWithPaths';
 
 const routesConfig = [
   { label: 'Counter', component: Counter },
@@ -35,7 +40,7 @@ const routesConfig = [
   { label: 'useCounter2', component: UseCounter2 },
   { label: 'useCycle', component: UseCycle },
   { label: 'Mortgage Calculator', component: MortgageCalculator },
-  { label: 'Suspense', component: SuspensePage },
+  { label: 'Suspense', component: Suspense },
   { label: 'useArray', component: UseArrayPage },
   { label: 'useDebounce', component: UseDebouncePage },
   { label: 'useSet', component: UseSetPage },
@@ -46,12 +51,11 @@ const routesConfig = [
   { label: 'UseBoolean', component: UseBooleanPage },
 ];
 
-// Aplicar la transformación
+// Apply path transformation
 const routesWithPaths = createRoutesWithPaths(routesConfig);
 
 export default [
   { path: '/', label: 'Home', component: Index },
   ...routesWithPaths,
 ] as const;
-// "as const" is used here to preserve exact string literals (e.g., "/counter") instead of widening to generic 'string' type.
-// This enables TypeScript to extract specific paths for type-safe routing and Link components.
+// "as const" preserves exact string literals for type-safe routing
