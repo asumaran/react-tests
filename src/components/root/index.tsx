@@ -6,6 +6,7 @@ import { useState, useRef, useEffect } from 'react';
 const Home = () => {
   const [query, setQuery] = useState('');
   const [selectedIndex, setSelectedIndex] = useState(-1);
+  const [prevQuery, setPrevQuery] = useState(query);
   const searchInputRef = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
 
@@ -13,15 +14,13 @@ const Home = () => {
     r.label.toLowerCase().includes(query.toLowerCase()),
   );
 
-  // Reset selected index when filtered routes change
-  useEffect(() => {
-    // Auto-select first item when there are filtered results and query is not empty
-    if (filteredRoutes.length > 0 && query.trim() !== '') {
-      setSelectedIndex(0);
-    } else {
-      setSelectedIndex(-1);
-    }
-  }, [filteredRoutes.length, query]);
+  // Reset selected index when query changes (adjusting state during render).
+  if (prevQuery !== query) {
+    setPrevQuery(query);
+    setSelectedIndex(
+      filteredRoutes.length > 0 && query.trim() !== '' ? 0 : -1,
+    );
+  }
 
   // Handle Cmd+F to focus search input
   useEffect(() => {
