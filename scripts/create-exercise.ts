@@ -117,7 +117,7 @@ async function main() {
       try {
         execSync(`code "${indexPath}"`, { stdio: 'pipe' });
         p.log.success('Opened in VSCode');
-      } catch (error) {
+      } catch {
         p.log.warn('Could not open VSCode automatically');
       }
     }
