@@ -22,7 +22,9 @@ function useWindowSize(): WindowSize {
     width: typeof window !== 'undefined' ? window.innerWidth : 0,
   });
 
-  const timeoutIdRef = useRef<NodeJS.Timeout>(undefined);
+  const timeoutIdRef = useRef<ReturnType<typeof setTimeout> | undefined>(
+    undefined,
+  );
 
   useEffect(() => {
     function handleResize() {
