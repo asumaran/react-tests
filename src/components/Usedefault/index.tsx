@@ -1,11 +1,14 @@
 import { useState } from 'react';
 
-function useDefault(defaultValue, initialValue) {
+function useDefault<T>(
+  defaultValue: T,
+  initialValue: T,
+): [T, (val: T | null | undefined) => void] {
   // throw 'Not implemented';
 
-  const [val, setVal] = useState(initialValue);
+  const [val, setVal] = useState<T>(initialValue);
 
-  function setValInternal(val) {
+  function setValInternal(val: T | null | undefined) {
     if (val === null || val === undefined) {
       setVal(defaultValue);
     } else {
