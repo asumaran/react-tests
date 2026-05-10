@@ -1,14 +1,14 @@
 import { useCallback, useRef, useState } from 'react';
 
 export function UseSetPage() {
-  const { set, add, remove, toggle, reset, clear, has } = useSet(
+  const { set, add, remove, toggle, reset, clear } = useSet(
     new Set(['hello']),
   );
 
   return (
     <div>
       <button onClick={() => add(Date.now().toString())}>Add</button>
-      <button onClick={() => remove('hello')} disabled={!has('hello')}>
+      <button onClick={() => remove('hello')} disabled={!set.has('hello')}>
         Remove 'hello'
       </button>
       <button onClick={() => toggle('hello')}>Toggle hello</button>
@@ -26,7 +26,6 @@ export interface UseSetReturn<T> {
   toggle: (key: T) => void;
   reset: () => void;
   clear: () => void;
-  has: (key: T) => boolean;
 }
 
 function useSet<T>(initialState = new Set<T>()): UseSetReturn<T> {
@@ -76,18 +75,6 @@ function useSet<T>(initialState = new Set<T>()): UseSetReturn<T> {
     setSet(new Set());
   }, []);
 
-  // Hack: To get real current value of set
-  // Create a ref for set
-  const setRef = useRef<Set<T> | undefined>(undefined);
-
-  // but then given that set changes on every render assign set manually to the current prop of the reference
-  // this will allow setRef to always have the current state of set but it will not cause useCallback to update
-  // the reference of the funcion it holds.
-  setRef.current = set;
-  const has: UseSetReturn<T>['has'] = useCallback((key) => {
-    return setRef.current!.has(key);
-  }, []);
-
   return {
     set,
     add,
@@ -95,7 +82,6 @@ function useSet<T>(initialState = new Set<T>()): UseSetReturn<T> {
     toggle,
     reset,
     clear,
-    has,
   };
 }
 
