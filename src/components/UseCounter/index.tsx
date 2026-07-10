@@ -36,7 +36,7 @@ interface UseCounterReturn {
   setCount: Dispatch<SetStateAction<number>>;
 }
 
-export default function UseCounter2() {
+export default function UseCounter() {
   const { count, increment, decrement, reset, setCount } = useCounter();
   console.log('setCount', setCount); // only to silence ESLint
   return (

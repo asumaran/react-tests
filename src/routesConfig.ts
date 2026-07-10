@@ -13,7 +13,7 @@ import Tabs from '@/components/tabs';
 import Accordion from '@/components/Accordion';
 import ProgressBar from '@/components/ProgressBar';
 import ClickAnywhere from '@/components/ClickAnywhere';
-import UseCounter2 from '@/components/UseCounter2';
+import UseCounter from '@/components/UseCounter';
 import UseCycle from '@/components/UseCycle';
 import MortgageCalculator from '@/components/MortgageCalculator';
 import Suspense from '@/components/Suspense';
@@ -38,7 +38,7 @@ const routesConfig = [
   { label: 'Accordion', component: Accordion },
   { label: 'Progress Bar', component: ProgressBar },
   { label: 'Click Anywhere', component: ClickAnywhere },
-  { label: 'useCounter2', component: UseCounter2 },
+  { label: 'useCounter', component: UseCounter },
   { label: 'useCycle', component: UseCycle },
   { label: 'Mortgage Calculator', component: MortgageCalculator },
   { label: 'Suspense', component: Suspense },

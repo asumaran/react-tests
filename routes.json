@@ -36,8 +36,8 @@
     "componentPath": "@/components/ClickAnywhere"
   },
   {
-    "label": "useCounter2",
-    "componentPath": "@/components/UseCounter2"
+    "label": "useCounter",
+    "componentPath": "@/components/UseCounter"
   },
   {
     "label": "useCycle",
