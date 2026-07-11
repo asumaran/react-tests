@@ -94,5 +94,9 @@
   {
     "label": "Usestatewithreset",
     "componentPath": "@/components/Usestatewithreset"
+  },
+  {
+    "label": "Usemap",
+    "componentPath": "@/components/Usemap"
   }
 ]

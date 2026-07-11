@@ -28,6 +28,7 @@ import UseBooleanPage from '@/components/UseBooleanPage';
 import Usedefault from '@/components/Usedefault';
 import Usecounter2 from '@/components/Usecounter2';
 import Usestatewithreset from '@/components/Usestatewithreset';
+import Usemap from '@/components/Usemap';
 import { createRoutesWithPaths } from './lib/createRoutesWithPaths';
 
 const routesConfig = [
@@ -55,6 +56,7 @@ const routesConfig = [
   { label: 'Usedefault', component: Usedefault },
   { label: 'Usecounter2', component: Usecounter2 },
   { label: 'Usestatewithreset', component: Usestatewithreset },
+  { label: 'Usemap', component: Usemap },
 ];
 
 // Apply path transformation
