@@ -90,5 +90,9 @@
   {
     "label": "Usecounter2",
     "componentPath": "@/components/Usecounter2"
+  },
+  {
+    "label": "Usestatewithreset",
+    "componentPath": "@/components/Usestatewithreset"
   }
 ]
