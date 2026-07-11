@@ -86,5 +86,9 @@
   {
     "label": "Usedefault",
     "componentPath": "@/components/Usedefault"
+  },
+  {
+    "label": "Usecounter2",
+    "componentPath": "@/components/Usecounter2"
   }
 ]

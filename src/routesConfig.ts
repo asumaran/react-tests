@@ -26,6 +26,7 @@ import UseDataTablePage from '@/components/UseDataTablePage';
 import TodoListPage from '@/components/TodoListPage';
 import UseBooleanPage from '@/components/UseBooleanPage';
 import Usedefault from '@/components/Usedefault';
+import Usecounter2 from '@/components/Usecounter2';
 import { createRoutesWithPaths } from './lib/createRoutesWithPaths';
 
 const routesConfig = [
@@ -51,6 +52,7 @@ const routesConfig = [
   { label: 'TodoList', component: TodoListPage },
   { label: 'UseBoolean', component: UseBooleanPage },
   { label: 'Usedefault', component: Usedefault },
+  { label: 'Usecounter2', component: Usecounter2 },
 ];
 
 // Apply path transformation
